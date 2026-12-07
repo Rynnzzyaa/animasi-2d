@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #0d0f14;
+    color: #e6eaf2;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.studio {
+    width: 100%;
+    max-width: 1120px;
+    background: #151922;
+    border: 1px solid #262c3a;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+    background: #1a202c;
+    border-bottom: 1px solid #262c3a;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #38bdf8;
+    box-shadow: 0 0 10px #38bdf8;
+}
+
+.brand h1 {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.controls-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.viewport-wrap {
+    background: #090b0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+}
+
+#stage {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    background: #11151f;
+    display: block;
+}
+
+.timeline-bar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 18px;
+    background: #1a202c;
+    border-top: 1px solid #262c3a;
+    flex-wrap: wrap;
+}
+
+.transport {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn, select {
+    background: #232a38;
+    color: #e6eaf2;
+    border: 1px solid #323b4f;
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+.btn:hover, select:hover {
+    background: #2d3648;
+    border-color: #4a5772;
+}
+
+.btn-accent {
+    background: #0284c7;
+    border-color: #38bdf8;
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-accent.recording {
+    background: #dc2626;
+    border-color: #f87171;
+}
+
+#scrubber {
+    flex: 1;
+    min-width: 160px;
+    accent-color: #38bdf8;
+    cursor: pointer;
+}
+
+.timecode {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 13px;
+    color: #94a3b8;
+    min-width: 105px;
+    text-align: right;
+}
